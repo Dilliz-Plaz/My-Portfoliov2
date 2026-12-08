@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="icon"
+      type="image/png"
+      href="../assets/images/Timberline Theatre.png"
+    />
+    <title>About Us | Timberline Theatre</title>
+  </head>
+  <body class="text-white bg-zinc-950/95">
+    <noscript>
+      <p>
+        JavaScript is disabled in your browser. Please enable it for full
+        functionality.
+      </p>
+    </noscript>
+    <header class="w-full fixed top-6 px-4 z-50 min-h-20">
+      <div
+        class="flex items-center bg-zinc-950/80 backdrop-blur-md gap-4 max-w-7xl p-3 mx-auto justify-between rounded-3xl"
+      >
+        <a href="../index.html" class="flex gap-4">
+          <img
+            id="Logo"
+            src="../assets/images/Timberline Theatre.png"
+            width="60"
+            height=""
+            alt="Timberline Theater Logo"
+            class="rounded-3xl md:block min-w-10"
+          />
+          <div class="self-center">
+            <h1 class="md:text-4xl text-2xl text-left font-bold">
+              Timberline Theatre
+            </h1>
+          </div>
+        </a>
+        <div class="ml-auto font-semibold select-none">
+          <nav class="">
+            <ul class="flex gap-10 text-2xl items-center">
+              <li
+                class="hidden md:block transition duration-50 hover:scale-[1.10] hover:rotate-2 select-none"
+              >
+                <a href="../index.html">Home</a>
+              </li>
+              <li
+                class="hidden md:block transition duration-50 hover:scale-[1.10] hover:rotate-2 select-none"
+              >
+                <a href="aboutus.html">About Us</a>
+              </li>
+              <li
+                id="hbutton"
+                class="transition select-none duration-50 hover:scale-[1.10] bg-blue-900 font-semibold cursor-pointer text-white font-mono p-3 border-4 border-zinc-950 rounded-2xl active:border-amber-400 active:bg-zinc-950 active:text-white bg-origin-border"
+              >
+                <a
+                  href="https://cur8.com/18285/project/142781"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >TICKETS</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class="">
+      <section
+        class="content-center p-10 bg-[url(../../assets/images/filleractors)] bg-cover bg-center"
+        id="about-us"
+      >
+        <div class="flex-col flex md:flex-row gap-8 pt-36">
+          <div class="w-full md:w-2/3">
+            <div class="backdrop-blur-none text-7xl font-extrabold p-6">
+              <h2>About us</h2>
+            </div>
+            <p
+              class="text-lg text-left bg-zinc-950/80 backdrop-blur-md rounded-3xl p-6"
+            >
+              The Timberline Secondary School musical theatre cast is a
+              powerhouse of young local talent, known for bringing ambitious and
+              incredibly entertaining productions to the Campbell River stage.
+              Comprised of dedicated student actors, singers, dancers, and a
+              hardworking stagecraft crew, this dynamic team pours months of
+              after-school rehearsals into their highly anticipated annual
+              spring shows. From classic hits to visually stunning
+              adaptations—like their standout 2026 production of Big
+              Fish—Timberline's cast consistently delivers Broadway-level
+              energy, heart, and unforgettable theatrical magic to the
+              community!
+            </p>
+          </div>
+          <div
+            class="w-full md:w-72 lg:w-95 shrink-0 bg-zinc-950/80 backdrop-blur-md rounded-2xl p-2.5 mx-auto self-center"
+          >
+            <div class="relative rounded-xl aspect-3/4 w-full overflow-hidden">
+              <div
+                class="absolute top-0 inset-x-0 text-center p-3 bg-linear-to-b from-zinc-950/90 to-transparent"
+              >
+                <h3 class="text-2xl font-black" id="cast-name">This website</h3>
+                <h4 class="text-xs" id="cast-real-name">Requires JS</h4>
+              </div>
+              <div>
+                <img
+                  class="w-full h-full object-cover text-zinc-950 object-cover"
+                  id="cast-photo"
+                  src="../assets/images/actorfill34.png"
+                  alt="Cast Member Photo"
+                />
+              </div>
+              <button
+                type="button"
+                id="cast-next"
+                class="cursor-pointer absolute top-1/2 -translate-y-1/2 right-3 bg-zinc-950/80 backdrop-blur-md size-10 rounded-xl text-white font-bold transition-all duration-150 active:bg-zinc-950 active:text-white ease-in-out active:scale-90"
+                aria-label="Cast Member Next"
+              >
+                &gt;
+              </button>
+              <button
+                type="button"
+                id="cast-last"
+                class="cursor-pointer absolute top-1/2 -translate-y-1/2 left-3 bg-zinc-950/80 backdrop-blur-md size-10 rounded-xl text-white font-bold transition-all duration-150 active:bg-zinc-950 active:text-white ease-in-out active:scale-90"
+                aria-label="Cast Member Last"
+              >
+                &lt;
+              </button>
+            </div>
+            <div
+              class="min-h-20 flex items-center justify-center p-3 text-center"
+            >
+              <p class="font-bold" id="cast-quote">
+                "This website requires JS"
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="p-10 bg-[url(../../assets/images/filler.png)] bg-cover bg-center mt-2.5 md:block"
+      >
+        <div class="flex-col-reverse flex md:flex-row gap-8 pt-18 pb-18">
+          <div
+            class="w-full md:w-72 lg:w-95 shrink-0 bg-zinc-950/80 backdrop-blur-md rounded-2xl p-2.5 mx-autoself-center"
+          >
+            <div
+              class="relative rounded-xl aspect-3/4 w-full overflow-hidden bg-linear-to-b"
+            >
+              <div
+                class="absolute top-0 inset-x-0 text-center p-3 from-zinc-950/90 to-transparent"
+              >
+                <h3 class="text-2xl font-black" id="crew-name">This website</h3>
+                <h4 class="text-xs" id="crew-role">Requires JS</h4>
+              </div>
+              <img
+                class="rounded-xl aspect-3/4 w-full overflow-hidden text-zinc-950 object-cover"
+                id="crew-photo"
+                src="../assets/images/actorfill34.png"
+                alt="Crew Member Image"
+              />
+
+              <button
+                type="button"
+                id="crew-next"
+                class="cursor-pointer absolute top-1/2 -translate-y-1/2 right-3 bg-zinc-950/80 backdrop-blur-md size-10 rounded-xl text-white font-bold transition-all duration-150 active:bg-zinc-950 active:text-white ease-in-out active:scale-90"
+                aria-label="Crew Member Next"
+              >
+                &gt;
+              </button>
+              <button
+                type="button"
+                id="crew-last"
+                class="cursor-pointer absolute top-1/2 -translate-y-1/2 left-3 bg-zinc-950/80 backdrop-blur-md size-10 rounded-xl text-white font-bold transition-all duration-150 active:bg-zinc-950 active:text-white ease-in-out active:scale-90"
+                aria-label="Crew Member Last"
+              >
+                &lt;
+              </button>
+            </div>
+          </div>
+          <div class="w-full md:w-2/3">
+            <div class="backdrop-blur-none text-7xl font-extrabold p-6">
+              <h2>Our Crew</h2>
+            </div>
+            <p
+              class="text-lg text-left bg-zinc-950/80 backdrop-blur-md rounded-3xl p-6"
+            >
+              The Timberline Secondary School musical theatre tech team is the
+              brilliant, unseen engine driving every spectacular production on
+              the Campbell River stage. Comprised of innovative student sound
+              engineers, lighting technicians, set builders, and meticulous
+              stage managers, this dedicated crew works tirelessly behind the
+              scenes for months to execute complex cues and seamless
+              transitions. From crystal-clear audio mixing to visually stunning
+              set designs and dynamic lighting—elements crucial to the immersive
+              world-building of their standout 2026 production of Big
+              Fish—Timberline's tech crew consistently delivers
+              professional-caliber production value, proving that some of the
+              greatest theatrical magic happens entirely behind the curtain!
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer" class="flex items-center bg-black/30">
+      <div class="p-5 flex gap-2.5 flex-col">
+        <h3 class="text-3xl font-bold">Timberline Theatre Department</h3>
+        <p class="text-xs">Designed with love in 🍁</p>
+      </div>
+      <div class="flex gap-2.5 justify-self-center ml-auto p-5">
+        <a
+          href="https://media.sd72.bc.ca/media/Default/medialib/op-143-freedom-of-information-and-protection-of-privacy.8a669c506.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >SD72 Privacy Policy</a
+        >
+        <a
+          href="https://media.sd72.bc.ca/media/Default/medialib/op-140-technology-and-acceptable-use.3d29247119.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >SD72 Terms of Use</a
+        >
+        <a
+          href="https://cur8.com/privacy-policy"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >Cur8 Privacy Policy</a
+        >
+      </div>
+    </footer>
+  </body>
+  <script src="../src/scripts/cast-script.js" defer></script>
+</html>

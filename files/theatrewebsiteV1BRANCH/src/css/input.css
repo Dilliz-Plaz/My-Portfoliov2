@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-timberline-red: #ef1b1c;
+}
+
+@layer base {
+  h1 {
+    font-size: var(--text-3xl);
+  }
+  h2 {
+    font-size: var(--text-3xl);
+    font-weight: bolder;
+  }
+  button,
+  #hbutton {
+    user-select: none;
+  }
+}

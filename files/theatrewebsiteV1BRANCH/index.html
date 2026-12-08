@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="The Official Website of Timberline Secondary Theatre, located in Campbell River BC"
+    />
+    <style type="text/tailwindcss"></style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="./assets/images/Timberline Theatre.png"
+    />
+    <title>Home Page | Timberline Theatre</title>
+  </head>
+  <body class="text-white bg-zinc-950/95 relative">
+    <noscript>
+      <p>
+        JavaScript is disabled in your browser. Please enable it for full
+        functionality.
+      </p>
+    </noscript>
+    <header id="header" class="w-full fixed top-6 px-4 z-50 min-h-20">
+      <div
+        class="flex items-center bg-zinc-950/80 backdrop-blur-md gap-4 max-w-7xl p-3 mx-auto justify-between rounded-3xl"
+      >
+        <a href="./index.html" class="flex gap-4">
+          <img
+            id="Logo"
+            src="./assets/images/Timberline Theatre.png"
+            width="60"
+            height=""
+            alt="Timberline Theater Logo"
+            class="rounded-3xl md:block min-w-10"
+          />
+          <div class="self-center">
+            <h1 class="md:text-4xl text-2xl text-left font-bold">
+              Timberline Theatre
+            </h1>
+          </div>
+        </a>
+        <div class="ml-auto font-semibold select-none">
+          <nav class="">
+            <ul class="flex gap-10 text-2xl items-center">
+              <li
+                class="hidden md:block transition duration-50 hover:scale-[1.10] hover:rotate-2 select-none"
+              >
+                <a href="./index.html">Home</a>
+              </li>
+              <li
+                class="hidden md:block transition duration-50 hover:scale-[1.10] hover:rotate-2 select-none"
+              >
+                <a href="./pages/aboutus.html">About Us</a>
+              </li>
+              <li
+                id="hbutton"
+                class="transition select-none duration-50 hover:scale-[1.10] bg-blue-900 font-semibold cursor-pointer text-white font-mono p-3 border-4 border-zinc-950 rounded-2xl active:border-amber-400 active:bg-zinc-950 active:text-white bg-origin-border"
+              >
+                <a
+                  href="https://cur8.com/18285/project/142781"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >TICKETS</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="hero" class="min-h-screen flex flex-col lg:flex-row">
+        <div
+          class="bg-[url('./assets/images/image.png')] bg-cover w-full lg:w-3/5 bg-center min-h-100"
+        ></div>
+        <div
+          class="pt-5 pb-5 w-full lg:w-2/5 bg-[#460809] text-gray-100 flex-col justify-center lg:justify-start px-8 content-center md:px-16"
+        >
+          <h2 class="p-5 text-5xl text-center md:text-left font-bold">
+            Welcome to Timberline Theatre!
+          </h2>
+          <hr class="ml-2.5 mr-2.5" />
+          <p
+            class="p-5 md:pr-24 leading-relaxed text-center md:text-left text-xl"
+          >
+            The Timberline Theatre Program gives students hands-on experience in
+            every side of live performance—from acting and musical theatre to
+            sound design, lighting, and technical stagecraft. Produced right
+            here at Timberline Secondary School in Campbell River, each
+            production brings our cast, crew, and community together for
+            unforgettable nights of live theatre.
+          </p>
+          <div class="p-5 flex gap-4 flex-wrap md:justify-start justify-center">
+            <a
+              class="hover:scale-[1.10] cursor-pointer font-mono bg-blue-900 text-white p-3 border-4 border-zinc-950 rounded-2xl font-bold active:border-amber-400 active:bg-zinc-950 active:text-white bg-origin-border transition-all duration-200 ease-in-out active:-translate-y-1 active:scale-90"
+              href="https://cur8.com/18285/project/142781"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Get Your Tickets Today!</a
+            >
+
+            <a
+              href="#whatson"
+              class="hover:scale-[1.10] cursor-pointer text-white bg-zinc-950 p-3 border-4 border-zinc-950 rounded-2xl font-bold active:border-amber-400 active:bg-zinc-950 active:text-white bg-origin-border transition-all duration-200 ease-in-out active:-translate-y-1 active:scale-90"
+              >What's on?</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="aboutus" class="">
+        <div class="flex flex-col lg:flex-row w-full mt-3 flex-wrap">
+          <div class="flex-1 bg-[#460809] m-5 rounded-3xl">
+            <h3 class="text-center text-3xl font-bold p-5">Our Director</h3>
+            <hr class="mr-20 ml-20" />
+            <img
+              class="float-end w-1/3 m-5 mr-20 rounded-3xl border-3 border-white md:block hidden"
+              src="./assets/images/man.png"
+              alt="A photo of the director, Ms. MacFarlane"
+            />
+            <p
+              class="text-xl p-5 px-6 md:ml-9 md:px-12 md:pr-20 text-center md:text-justify"
+            >
+              Led by teacher and director Ms. McFarlane, Timberline Theatre
+              brings out the best in every student on stage and behind the
+              scenes. With a passion for musical theatre and arts education, she
+              guides the cast and crew from first auditions and table reads
+              through blocking, choreography, and opening night. Committed to
+              building a supportive, collaborative rehearsal room, Ms. McFarlane
+              helps young performers at Timberline Secondary School grow in
+              confidence, creativity, and stagecraft while bringing
+              unforgettable live theatre to the Campbell River community.
+            </p>
+            <div
+              class="px-6 pb-8 md:ml-9 md:px-12 flex justify-center md:justify-start"
+            >
+              <a
+                href="./pages/aboutus.html"
+                class="hover:scale-[1.10] cursor-pointer text-white bg-zinc-950 p-3 border-4 border-zinc-950 rounded-2xl font-bold active:border-amber-400 active:bg-zinc-950 active:text-white bg-origin-border transition-all duration-200 ease-in-out active:-translate-y-1 active:scale-90"
+                >About Us</a
+              >
+            </div>
+          </div>
+          <div
+            class="bg-[#1c398e] flex-1 m-5 rounded-3xl overflow-hidden"
+            id="whatson"
+          >
+            <div
+              class="bg-clip-border bg-[url('./assets/images/marshmellow.svg')] flex-1 size-full bg-auto bg-repeat"
+            >
+              <h3 class="text-center text-3xl font-bold p-5">Our Musical</h3>
+              <hr class="mr-20 ml-20" />
+              <img
+                class="float-start w-1/3 m-5 ml-20 border-white md:block hidden"
+                src="./assets/images/poster.png"
+                alt="A poster made by a student of Percy Jackson The Musical"
+              />
+              <p
+                class="text-xl p-5 px-6 md:px-12 md:pr-20 text-center md:text-justify"
+              >
+                This year we have chosen the musical
+                <strong>"The Lightning Thief: The Percy Jackson Musical"</strong
+                >.
+                <br />
+                As a son of Poseidon, Percy Jackson has newly discovered powers
+                he can't control, monsters on his trail, and is on an epic quest
+                to find Zeus's lightning bolt to prevent a war between the Greek
+                gods. Featuring an electrifying rock score and larger-than-life
+                stagecraft, The Lightning Thief: The Percy Jackson Musical is an
+                action-packed theatrical adventure for demigods and mortals
+                alike.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="p-5 flex-col flex md:flex-row gap-10">
+          <div class="flex-1">
+            <h2 class="text-4xl font-bold">
+              Where are we located?
+              <hr class="mt-5 mb-5" />
+            </h2>
+            <p class="text-xl">
+              Located at Timberline Secondary School (1681 South Dogwood Street)
+              in Campbell River, British Columbia, the Timberline Theatre sits
+              in the heart of our community just minutes from the Discovery
+              Passage waterfront. We respectfully acknowledge that our school,
+              our stage, and our stories are gathered on the traditional,
+              ancestral, and unceded territory of the Wei Wai Kum (Campbell
+              River Indian Band), We Wai Kai (Cape Mudge Indian Band), and
+              Homalco First Nations, within the traditional lands of the
+              Liǧʷiłdax̌ʷ (Laich-kwil-tach) peoples, and we are grateful to
+              learn, create, and share live theatre together on these lands.
+            </p>
+          </div>
+          <div class="flex-1">
+            <iframe
+              src="https://maps.google.com/maps?q=Timberline%20Secondary%20School%20Campbell%20River&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-72 rounded-2xl border-0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="footer" class="flex items-center bg-black/30">
+      <div class="p-5 flex gap-2.5 flex-col">
+        <h3 class="text-3xl font-bold">Timberline Theatre Department</h3>
+        <p class="text-xs">Designed with love in 🍁</p>
+      </div>
+      <div class="flex gap-2.5 justify-self-center ml-auto p-5">
+        <a
+          href="https://media.sd72.bc.ca/media/Default/medialib/op-143-freedom-of-information-and-protection-of-privacy.8a669c506.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >SD72 Privacy Policy</a
+        >
+        <a
+          href="https://media.sd72.bc.ca/media/Default/medialib/op-140-technology-and-acceptable-use.3d29247119.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >SD72 Terms of Use</a
+        >
+        <a
+          href="https://cur8.com/privacy-policy"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:underline"
+          >Cur8 Privacy Policy</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>
