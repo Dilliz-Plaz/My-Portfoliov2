@@ -4,11 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&display=swap"
+      rel="stylesheet"
+    />
     <title>Rotten Pickles</title>
   </head>
 
-  <body class="bg-[url('./NYCS.webp')] bg-fixed bg-cover text-neutral-950">
-    <header class="font-black text-9xl text-center p-5">Rotten Pickle</header>
+  <body class="bg-[url('/files/NYCS.webp')] bg-fixed bg-cover text-neutral-950">
+    <header
+      class="font-black text-9xl text-center p-5 font-['Cedarville_Cursive'] drop-shadow-2xl drop-shadow-[#B2F802]"
+    >
+      Rotten Pickle
+    </header>
     <section class="lg:hidden text-red-950 bg-red-700 w-screen">
       PLEASE USE A COMPUTER!!!
     </section>
@@ -18,7 +28,9 @@
           <div
             class="bg-[#B2F802]/50 border-10 border-green-900 h-150 w-300 rounded-3xl flex flex-col"
           >
-            <div class="font-black text-5xl text-center p-5 underline">
+            <div
+              class="font-black text-5xl text-center p-5 underline font-['Cedarville_Cursive']"
+            >
               Our Latest Show
             </div>
             <div
@@ -26,7 +38,7 @@
             >
               <div>
                 <img
-                  src="./RP.png"
+                  src="/files/RP.png"
                   width="360"
                   height="360"
                   class="p-2 rounded-2xl"
@@ -39,7 +51,7 @@
                   </h2>
                 </div>
                 <audio controls preload="auto" class="">
-                  <source src="./GC.wav" type="audio/wav" />
+                  <source src="/files/GC.wav" type="audio/wav" />
                   Your browser does not support the audio element.
                 </audio>
               </div>
@@ -51,7 +63,11 @@
         <div
           class="bg-[#B2F802]/50 border-10 border-green-900 w-1/2 rounded-3xl ml-25 text-center"
         >
-          <h2 class="underline font-bold text-5xl p-2.5">Letter</h2>
+          <h2
+            class="underline font-['Cedarville_Cursive'] font-bold text-5xl p-2.5"
+          >
+            Letter
+          </h2>
           <p class="px-5 text-lg">
             Ello! I know I already said thank you but I thought I should again.
             Have a student teacher is always awesome. I hope your job hunt goes
@@ -64,7 +80,9 @@
         <div
           class="bg-[#B2F802]/50 border-10 border-green-900 w-1/2 rounded-3xl mr-25 text-center"
         >
-          <h1 class="underline font-bold text-5xl p-2.5">
+          <h1
+            class="underline font-bold text-5xl p-2.5 font-['Cedarville_Cursive']"
+          >
             Documents and Scripts
           </h1>
           <p class="text-lg hover:text-blue-700 hover:underline">
