@@ -3,12 +3,78 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Rotten Pickles</title>
   </head>
-  <body>
-    <audio controls>
-      <source src="./GC.wav" type="audio/wav" />
-      Your browser does not support the audio element.
-    </audio>
+
+  <body class="bg-[url('./NYCS.webp')] bg-fixed bg-cover text-neutral-950">
+    <header class="font-black text-9xl text-center p-5">Rotten Pickle</header>
+    <section class="lg:hidden text-red-950 bg-red-700 w-screen">
+      PLEASE USE A COMPUTER!!!
+    </section>
+    <main class="hidden lg:block">
+      <section class="h-screen p-10">
+        <div class="flex justify-center content-center">
+          <div
+            class="bg-[#B2F802]/50 border-10 border-green-900 h-150 w-300 rounded-3xl flex flex-col"
+          >
+            <div class="font-black text-5xl text-center p-5 underline">
+              Our Latest Show
+            </div>
+            <div
+              class="bg-black/50 border-green-900 border-7 flex content-center justify-center m-auto rounded-2xl"
+            >
+              <div>
+                <img
+                  src="./RP.png"
+                  width="360"
+                  height="360"
+                  class="p-2 rounded-2xl"
+                />
+              </div>
+              <div class="flex-col p-5 justify-center content-center">
+                <div class="">
+                  <h2 class="pb-2 font-bold text-left text-2xl w-60">
+                    The Story of Systemic Racism Hits New York
+                  </h2>
+                </div>
+                <audio controls preload="auto" class="">
+                  <source src="./GC.wav" type="audio/wav" />
+                  Your browser does not support the audio element.
+                </audio>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="flex gap-50 mx-auto text-neutral-950">
+        <div
+          class="bg-[#B2F802]/50 border-10 border-green-900 w-1/2 rounded-3xl ml-25 text-center"
+        >
+          <h2 class="underline font-bold text-5xl p-2.5">Letter</h2>
+          <p class="px-5 text-lg">
+            Ello! I know I already said thank you but I thought I should again.
+            Have a student teacher is always awesome. I hope your job hunt goes
+            good and we see back at Timberline at in the near future. This was a
+            really fun unit and over all was pretty epic. I do have to say, I
+            wish we had a bit more time on the final. But hey missusers of class
+            time cant complain
+          </p>
+        </div>
+        <div
+          class="bg-[#B2F802]/50 border-10 border-green-900 w-1/2 rounded-3xl mr-25 text-center"
+        >
+          <h1 class="underline font-bold text-5xl p-2.5">
+            Documents and Scripts
+          </h1>
+          <p class="text-lg hover:text-blue-700 hover:underline">
+            <a
+              href="https://schooldistrict72-my.sharepoint.com/:w:/r/personal/dylan_seifert_stu_sd72_bc_ca/Documents/ELA10%235.docx?d=we763293b53f345e085ef4b5632b912f7&csf=1&web=1&e=ukDfnj"
+              >The Script</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
