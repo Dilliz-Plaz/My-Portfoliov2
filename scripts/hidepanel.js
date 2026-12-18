@@ -9,7 +9,7 @@ function mobilePanel() {
   panel.classList.toggle("w-1/4");
   panel.classList.toggle("w-14");
   otherControls.classList.toggle("hidden");
-  hideButton.classList.toggle("justify-between");
+  hideButton.classList.toggle("justify-center");
 }
 if (window.innerWidth < 768) {
   mobilePanel();
