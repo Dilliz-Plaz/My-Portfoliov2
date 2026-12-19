@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scrollbar-thumb-zinc-400">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,183 +21,446 @@
       type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
     />
+    <style type="text/tailwindcss">
+      @theme {
+        --color-pickle: #ddf675;
+      }
+    </style>
     <title>Links</title>
   </head>
-  <body class="relative bg-linear-to-r from-[#fe2c55] to-[#443afe]">
-    <nav
-      id="menu"
-      class="fixed inset-0 font-[edu_nsw_act_cursive] z-50 text-center transition duration-300 opacity-0 hidden"
-    >
-      <div class="fixed top-0 right-0 z-50 bg-black/70 w-100 h-screen">
-        <h2 class="text-white p-10 text-5xl font-bold underline">Legend</h2>
-        <ul class="text-2xl font-[roboto] text-white">
-          <li>
-            <a
-              href="../index.html"
-              class="hover:underline hover:text-blue-600 hover:font-bold"
-              >Home</a
-            >
-          </li>
-          <li>
-            <a
-              href="../pages/gaming.html"
-              class="hover:underline hover:text-green-600 hover:font-bold"
-              >Games</a
-            >
-          </li>
-          <li>
-            <a
-              href="../pages/links.html"
-              class="hover:underline hover:text-purple-600 hover:font-bold"
-              >Links</a
-            >
-          </li>
-          <li>
-            <a
-              href="../pages/Experience.html"
-              class="hover:underline hover:text-blue-600 hover:font-bold"
-              >Experience</a
-            >
-          </li>
-          <li>
-            <a
-              href="../pages/photography.html"
-              class="hover:underline hover:text-orange-600 hover:font-bold"
-              >Photography</a
-            >
-          </li>
-        </ul>
-      </div>
-    </nav>
-    <div class="">
+  <body
+    class="text-pickle font-['Roboto'] relative w-full bg-zinc-950 bg-[radial-gradient(#ddf675_1px,transparent_1px)] bg-size-[16px_16px] h-screen"
+  >
+    <div class="h-50">
       <header
-        class="flex flex-row relative py-6 justify-center bg-[url(../../assets/socialbg.png)]"
+        class="drop-shadow-2xl absolute inset-x-0 top-6 transform w-[95%] max-w-7xl mx-auto gap-5 bg-zinc-800 rounded-3xl p-5 flex content-center items-center justify-between"
       >
-        <h1 class="text-5xl font-black font-['Roboto'] text-blue-950">
-          Links!
-        </h1>
-        <div class="">
-          <i
-            id="menubtn"
-            class="ph ph-list text-5xl absolute right-2 hover:rotate-90 transition duration-200 cursor-pointer"
-          ></i>
+        <div class="flex gap-5">
+          <img
+            src="../Website logo.png"
+            class="size-20"
+            alt="Main Website Logo"
+          />
+          <div class="self-center">
+            <h1 class="text-5xl font-bold">Dilliz Plaz's Site</h1>
+          </div>
+        </div>
+        <div class="pr-3 text-2xl hidden md:block">
+          <ul class="flex gap-5">
+            <li><a href="../index.html" class="hover:underline">Home</a></li>
+            <li>
+              <a href="./pages/links.html" class="hover:underline">Links</a>
+            </li>
+            <li>
+              <a href="./pages/Experience.html" class="hover:underline"
+                >Experience</a
+              >
+            </li>
+            <li>
+              <a href="./pages/gaming.html" class="hover:underline">Gaming</a>
+            </li>
+            <li>
+              <a href="./pages/photography.html" class="hover:underline"
+                >Photography</a
+              >
+            </li>
+          </ul>
         </div>
       </header>
-
-      <section class="h-full justify-items-center">
-        <div class="flex flex-col w-full md px-4 social-container">
-          <a
-            href="https://www.youtube.com/@Dilliz_Plaz"
-            data-social="youtube"
-            class=""
-            ><div
-              class="hover:text-red-900 hover:shadow-2xl hover:-translate-2 m-10 text-center bg-red-700/50 border-4 border-red-700 p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">
-                Youtube
-              </h2>
-              <p class="text-lg">Check out my Youtube Channel today!</p>
-            </div>
-          </a>
-          <a
-            href="https://www.facebook.com/dilly.pickle.589/"
-            class=""
-            data-social="facebook"
-          >
-            <div
-              class="hover:text-blue-900 hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#0866ff]/50 border-4 border-[#0866ff] p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">
-                FaceBook
-              </h2>
-              <p class="text-lg">Check out my FaceBook Page today!</p>
-            </div></a
-          >
-          <div
-            data-social="tiktok"
-            class="hover:text-[#4be1ec] hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#4be1ec]/50 border-4 border-[#4be1ec] p-10 rounded-2xl"
-          >
-            <h2 class="text-top underline text-2xl font-bold mb-2">TikTok</h2>
-            <div class="flex justify-center gap-2">
-              <a href="https://www.tiktok.com/@dillypickle69420"
-                ><div class="">
-                  <p class="text-lg">
-                    <abbr title="Photo material">&#x1F4F7;Photography</abbr>
-                  </p>
-                </div></a
-              >
-              <a href="https://www.tiktok.com/@cawww408"
-                ><div class="">
-                  <p class="text-lg">
-                    <abbr title="Everything else">&#x1F464;Personal</abbr>
-                  </p>
-                </div></a
-              >
-            </div>
-          </div>
-          <a
-            href="https://www.instagram.com/dillis_plaz/"
-            data-social="insta"
-            class=""
-          >
-            <div
-              class="hover:text-[#ed8128] hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#ed8128]/50 border-4 border-[#ed8128] p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">
-                Instagram
-              </h2>
-              <p class="text-lg">Check out my Instagram Page today!</p>
-            </div></a
-          >
-          <a
-            href="https://steamcommunity.com/profiles/76561199473252532"
-            data-social="steam"
-            class=""
-          >
-            <div
-              class="hover:text-[#171D25] hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#171D25]/50 border-4 border-[#171D25] p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">Steam</h2>
-              <p class="text-lg">Shoot me a friend request!</p>
-            </div></a
-          >
-          <a
-            href="https://www.snapchat.com/add/notdeadyet69420?share_id=N_ZvsUi8THM&locale=en-CA"
-            data-social="snap"
-            class=""
-          >
-            <div
-              class="hover:text-[#FFFC00] hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#FFFC00]/50 border-4 border-[#FFFC00] p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">
-                Snapchat
-              </h2>
-              <p class="text-lg">Send me a message!</p>
-            </div></a
-          >
-          <a
-            href="https://open.spotify.com/playlist/37i9dQZF1FwNwuOT3SR1IV?si=6f15cf7390df42aa"
-            data-social="spotify"
-            class=""
-          >
-            <div
-              class="hover:text-[#1DB954] hover:shadow-2xl hover:-translate-2 m-10 text-center bg-[#1DB954]/50 border-4 border-[#1DB954] p-10 rounded-2xl"
-            >
-              <h2 class="text-top underline text-2xl font-bold mb-2">
-                Spotify
-              </h2>
-              <p class="text-lg">My current vibe playlist</p>
-            </div></a
-          >
-        </div>
-      </section>
     </div>
-    <footer class="">
-      <div class="absolute right-10">
-        <p>© Dylan Seifert 2026</p>
+    <section
+      id="main"
+      class="grid grid-cols-1 md:grid-cols-2 max-w-7xl mx-auto gap-10 md:px-0 px-3"
+    >
+      <div
+        id="igButton"
+        data-url="https://www.instagram.com/dillis_plaz/"
+        data-copy="dillis_plaz"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="igScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#833ab4] via-[#fd1d1d] to-[#fcaf45] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g fill="#27272a">
+              <path
+                d="M10.202,2.098c-1.49,.07-2.507,.308-3.396,.657-.92,.359-1.7,.84-2.477,1.619-.776,.779-1.254,1.56-1.61,2.481-.345,.891-.578,1.909-.644,3.4-.066,1.49-.08,1.97-.073,5.771s.024,4.278,.096,5.772c.071,1.489,.308,2.506,.657,3.396,.359,.92,.84,1.7,1.619,2.477,.779,.776,1.559,1.253,2.483,1.61,.89,.344,1.909,.579,3.399,.644,1.49,.065,1.97,.08,5.771,.073,3.801-.007,4.279-.024,5.773-.095s2.505-.309,3.395-.657c.92-.36,1.701-.84,2.477-1.62s1.254-1.561,1.609-2.483c.345-.89,.579-1.909,.644-3.398,.065-1.494,.081-1.971,.073-5.773s-.024-4.278-.095-5.771-.308-2.507-.657-3.397c-.36-.92-.84-1.7-1.619-2.477s-1.561-1.254-2.483-1.609c-.891-.345-1.909-.58-3.399-.644s-1.97-.081-5.772-.074-4.278,.024-5.771,.096m.164,25.309c-1.365-.059-2.106-.286-2.6-.476-.654-.252-1.12-.557-1.612-1.044s-.795-.955-1.05-1.608c-.192-.494-.423-1.234-.487-2.599-.069-1.475-.084-1.918-.092-5.656s.006-4.18,.071-5.656c.058-1.364,.286-2.106,.476-2.6,.252-.655,.556-1.12,1.044-1.612s.955-.795,1.608-1.05c.493-.193,1.234-.422,2.598-.487,1.476-.07,1.919-.084,5.656-.092,3.737-.008,4.181,.006,5.658,.071,1.364,.059,2.106,.285,2.599,.476,.654,.252,1.12,.555,1.612,1.044s.795,.954,1.051,1.609c.193,.492,.422,1.232,.486,2.597,.07,1.476,.086,1.919,.093,5.656,.007,3.737-.006,4.181-.071,5.656-.06,1.365-.286,2.106-.476,2.601-.252,.654-.556,1.12-1.045,1.612s-.955,.795-1.608,1.05c-.493,.192-1.234,.422-2.597,.487-1.476,.069-1.919,.084-5.657,.092s-4.18-.007-5.656-.071M21.779,8.517c.002,.928,.755,1.679,1.683,1.677s1.679-.755,1.677-1.683c-.002-.928-.755-1.679-1.683-1.677,0,0,0,0,0,0-.928,.002-1.678,.755-1.677,1.683m-12.967,7.496c.008,3.97,3.232,7.182,7.202,7.174s7.183-3.232,7.176-7.202c-.008-3.97-3.233-7.183-7.203-7.175s-7.182,3.233-7.174,7.203m2.522-.005c-.005-2.577,2.08-4.671,4.658-4.676,2.577-.005,4.671,2.08,4.676,4.658,.005,2.577-2.08,4.671-4.658,4.676-2.577,.005-4.671-2.079-4.676-4.656h0"
+              />
+            </g>
+          </svg>
+          <p
+            id="igCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            Dilliz Plaz
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcaf45] bg-clip-text text-transparent leading-none pb-2"
+            >
+              Instagram
+            </h2>
+            <p class="ml-1">
+              Check out my insta page for life updates and more!
+            </p>
+          </article>
+        </div>
       </div>
-    </footer>
+      <div
+        id="ytButton"
+        data-url="https://www.youtube.com/@Dilliz_Plaz"
+        data-copy="@Dilliz_Plaz"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="ytScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#ff0000] via-[#cc0000] to-[#282828] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-pulse [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M31.331,8.248c-.368-1.386-1.452-2.477-2.829-2.848-2.496-.673-12.502-.673-12.502-.673,0,0-10.007,0-12.502,.673-1.377,.37-2.461,1.462-2.829,2.848-.669,2.512-.669,7.752-.669,7.752,0,0,0,5.241,.669,7.752,.368,1.386,1.452,2.477,2.829,2.847,2.496,.673,12.502,.673,12.502,.673,0,0,10.007,0,12.502-.673,1.377-.37,2.461-1.462,2.829-2.847,.669-2.512,.669-7.752,.669-7.752,0,0,0-5.24-.669-7.752ZM12.727,20.758V11.242l8.364,4.758-8.364,4.758Z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="ytCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            @Dilliz_Plaz
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#ff0000] via-[#cc0000] to-[#282828] bg-clip-text text-transparent leading-none pb-2"
+            >
+              Youtube
+            </h2>
+            <p class="ml-1">See my most recent videos</p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="fbButton"
+        data-url="https://www.facebook.com/dilly.pickle.589/"
+        data-copy="dilly.pickle.589"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="fbScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#0866ff] via-[#1877f2] to-[#42a5f5] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M16,2c-7.732,0-14,6.268-14,14,0,6.566,4.52,12.075,10.618,13.588v-9.31h-2.887v-4.278h2.887v-1.843c0-4.765,2.156-6.974,6.835-6.974,.887,0,2.417,.174,3.043,.348v3.878c-.33-.035-.904-.052-1.617-.052-2.296,0-3.183,.87-3.183,3.13v1.513h4.573l-.786,4.278h-3.787v9.619c6.932-.837,12.304-6.74,12.304-13.897,0-7.732-6.268-14-14-14Z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="fbCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            dilly.pickle.589
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#0866ff] via-[#1877f2] to-[#42a5f5] bg-clip-text text-transparent leading-none pb-2"
+            >
+              FaceBook
+            </h2>
+            <p class="ml-1">
+              Check out my FaceBook page for life updates and more!
+            </p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="ttphButton"
+        data-url="https://www.tiktok.com/@dillypickle69420"
+        data-copy="@dillypickle69420"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="ttphScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#00f2ea] via-[#ff0050] to-[#00000] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M24.562,7.613c-1.508-.983-2.597-2.557-2.936-4.391-.073-.396-.114-.804-.114-1.221h-4.814l-.008,19.292c-.081,2.16-1.859,3.894-4.039,3.894-.677,0-1.315-.169-1.877-.465-1.288-.678-2.169-2.028-2.169-3.582,0-2.231,1.815-4.047,4.046-4.047,.417,0,.816,.069,1.194,.187v-4.914c-.391-.053-.788-.087-1.194-.087-4.886,0-8.86,3.975-8.86,8.86,0,2.998,1.498,5.65,3.783,7.254,1.439,1.01,3.19,1.606,5.078,1.606,4.886,0,8.86-3.975,8.86-8.86V11.357c1.888,1.355,4.201,2.154,6.697,2.154v-4.814c-1.345,0-2.597-.4-3.647-1.085Z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="ttphCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            Dilliz Plaz
+          </p>
+        </div>
+
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#00f2ea] via-[#ff0050] to-[#000000] bg-clip-text text-transparent leading-none pb-2"
+            >
+              TikTok Photography
+            </h2>
+            <p class="ml-1">Take a look at some photos I took</p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="ttpeButton"
+        data-url="https://www.tiktok.com/@cawww408"
+        data-copy="@cawww408"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="ttpeScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#00f2ea] via-[#ff0050] to-[#00000] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M24.562,7.613c-1.508-.983-2.597-2.557-2.936-4.391-.073-.396-.114-.804-.114-1.221h-4.814l-.008,19.292c-.081,2.16-1.859,3.894-4.039,3.894-.677,0-1.315-.169-1.877-.465-1.288-.678-2.169-2.028-2.169-3.582,0-2.231,1.815-4.047,4.046-4.047,.417,0,.816,.069,1.194,.187v-4.914c-.391-.053-.788-.087-1.194-.087-4.886,0-8.86,3.975-8.86,8.86,0,2.998,1.498,5.65,3.783,7.254,1.439,1.01,3.19,1.606,5.078,1.606,4.886,0,8.86-3.975,8.86-8.86V11.357c1.888,1.355,4.201,2.154,6.697,2.154v-4.814c-1.345,0-2.597-.4-3.647-1.085Z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="ttphCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            @cawww408
+          </p>
+        </div>
+
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#00f2ea] via-[#ff0050] to-[#000000] bg-clip-text text-transparent leading-none pb-2"
+            >
+              TikTok Personal
+            </h2>
+            <p class="ml-1">My Personal Titok Account</p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="stButton"
+        data-url="https://steamcommunity.com/profiles/76561199473252532"
+        data-copy="https://steamcommunity.com/profiles/76561199473252532"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="stScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#171a21] via-[#1b2838] to-[#2a475e] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#f4f4f5">
+              <path
+                d="M18.102 12.129c0-0 0-0 0-0.001 0-1.564 1.268-2.831 2.831-2.831s2.831 1.268 2.831 2.831c0 1.564-1.267 2.831-2.831 2.831-0 0-0 0-0.001 0h0c-0 0-0 0-0.001 0-1.563 0-2.83-1.267-2.83-2.83 0-0 0-0 0-0.001v0zM24.691 12.135c0-2.081-1.687-3.768-3.768-3.768s-3.768 1.687-3.768 3.768c0 2.081 1.687 3.768 3.768 3.768v0c2.080-0.003 3.765-1.688 3.768-3.767v-0zM10.427 23.76l-1.841-0.762c0.524 1.078 1.611 1.808 2.868 1.808 1.317 0 2.448-0.801 2.93-1.943l0.008-0.021c0.155-0.362 0.246-0.784 0.246-1.226 0-1.757-1.424-3.181-3.181-3.181-0.405 0-0.792 0.076-1.148 0.213l0.022-0.007 1.903 0.787c0.852 0.364 1.439 1.196 1.439 2.164 0 1.296-1.051 2.347-2.347 2.347-0.324 0-0.632-0.066-0.913-0.184l0.015 0.006zM15.974 1.004c-7.857 0.001-14.301 6.046-14.938 13.738l-0.004 0.054 8.038 3.322c0.668-0.462 1.495-0.737 2.387-0.737 0.001 0 0.002 0 0.002 0h-0c0.079 0 0.156 0.005 0.235 0.008l3.575-5.176v-0.074c0.003-3.12 2.533-5.648 5.653-5.648 3.122 0 5.653 2.531 5.653 5.653s-2.531 5.653-5.653 5.653h-0.131l-5.094 3.638c0 0.065 0.005 0.131 0.005 0.199 0 0.001 0 0.002 0 0.003 0 2.342-1.899 4.241-4.241 4.241-2.047 0-3.756-1.451-4.153-3.38l-0.005-0.027-5.755-2.383c1.841 6.345 7.601 10.905 14.425 10.905 8.281 0 14.994-6.713 14.994-14.994s-6.713-14.994-14.994-14.994c-0 0-0.001 0-0.001 0h0z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="stCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-100 font-black"
+          >
+            Dilly Pickle
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#66c0f4] via-[#c7d5e0] to-[#e5edf2] bg-clip-text text-transparent leading-none pb-2"
+            >
+              Steam
+            </h2>
+            <p class="ml-1">Shoot me a friend request!</p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="snButton"
+        data-url="https://www.snapchat.com/add/notdeadyet69420?share_id=N_ZvsUi8THM&locale=en-CA"
+        data-copy="notdeadyet69420"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="snScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#fffc00] via-[#ffe600] to-[#ffb800] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 32 32"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M30.893,22.837c-.208-.567-.606-.871-1.058-1.122-.085-.05-.163-.09-.23-.12-.135-.07-.273-.137-.41-.208-1.41-.747-2.51-1.69-3.274-2.808-.217-.315-.405-.648-.562-.996-.065-.186-.062-.292-.015-.389,.046-.074,.108-.138,.18-.188,.242-.16,.492-.323,.661-.432,.302-.195,.541-.35,.695-.46,.579-.405,.983-.835,1.236-1.315,.357-.672,.404-1.466,.13-2.175-.383-1.009-1.336-1.635-2.49-1.635-.243,0-.486,.025-.724,.077-.064,.014-.127,.028-.189,.044,.011-.69-.005-1.418-.066-2.135-.218-2.519-1.1-3.84-2.02-4.893-.589-.66-1.283-1.218-2.053-1.653-1.396-.797-2.979-1.202-4.704-1.202s-3.301,.405-4.698,1.202c-.773,.434-1.468,.994-2.057,1.656-.92,1.053-1.802,2.376-2.02,4.893-.061,.717-.077,1.449-.067,2.135-.062-.016-.125-.031-.189-.044-.238-.051-.481-.077-.724-.077-1.155,0-2.109,.626-2.491,1.635-.276,.71-.23,1.505,.126,2.178,.254,.481,.658,.911,1.237,1.315,.153,.107,.393,.262,.695,.46,.163,.106,.402,.261,.635,.415,.082,.053,.151,.123,.204,.205,.049,.1,.051,.208-.022,.408-.155,.341-.34,.668-.553,.976-.747,1.092-1.815,2.018-3.179,2.759-.723,.383-1.474,.639-1.791,1.502-.239,.651-.083,1.391,.525,2.015h0c.223,.233,.482,.429,.766,.58,.592,.326,1.222,.578,1.876,.75,.135,.035,.263,.092,.379,.169,.222,.194,.19,.486,.485,.914,.148,.221,.336,.412,.555,.564,.619,.428,1.315,.455,2.053,.483,.666,.025,1.421,.054,2.283,.339,.357,.118,.728,.346,1.158,.613,1.032,.635,2.446,1.503,4.811,1.503s3.789-.873,4.829-1.51c.427-.262,.796-.488,1.143-.603,.862-.285,1.617-.313,2.283-.339,.737-.028,1.433-.055,2.053-.483,.259-.181,.475-.416,.632-.69,.212-.361,.207-.613,.406-.789,.109-.074,.229-.129,.356-.162,.662-.173,1.301-.428,1.901-.757,.302-.162,.575-.375,.805-.63l.008-.009c.57-.61,.714-1.329,.48-1.964Zm-2.102,1.13c-1.282,.708-2.135,.632-2.798,1.059-.563,.363-.23,1.144-.639,1.426-.503,.347-1.989-.025-3.909,.609-1.584,.524-2.594,2.029-5.442,2.029s-3.835-1.502-5.444-2.033c-1.916-.634-3.406-.262-3.909-.609-.409-.282-.077-1.064-.639-1.426-.664-.427-1.516-.351-2.798-1.055-.816-.451-.353-.73-.081-.862,4.645-2.249,5.386-5.721,5.419-5.979,.04-.312,.084-.557-.259-.875-.332-.307-1.804-1.218-2.213-1.503-.676-.472-.973-.944-.754-1.523,.153-.401,.527-.552,.92-.552,.124,0,.248,.014,.369,.041,.742,.161,1.462,.533,1.879,.633,.05,.013,.102,.02,.153,.021,.222,0,.3-.112,.285-.366-.048-.812-.162-2.394-.034-3.872,.176-2.034,.831-3.042,1.61-3.934,.374-.428,2.132-2.286,5.493-2.286s5.123,1.85,5.497,2.276c.78,.891,1.436,1.899,1.61,3.934,.128,1.479,.018,3.061-.034,3.872-.018,.268,.063,.366,.285,.366,.052,0,.103-.008,.153-.021,.417-.1,1.137-.472,1.879-.633,.121-.027,.245-.041,.369-.041,.395,0,.766,.153,.92,.552,.219,.579-.077,1.051-.753,1.523-.409,.285-1.881,1.196-2.213,1.503-.344,.317-.299,.563-.259,.875,.033,.261,.773,3.734,5.419,5.979,.274,.137,.737,.416-.079,.871Z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="snCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            notdeadyet69420
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#fffc00] via-[#ffe600] to-[#ffb800] bg-clip-text text-transparent leading-none pb-2"
+            >
+              Snapchat
+            </h2>
+            <p class="ml-1">Send me a message!</p>
+          </article>
+        </div>
+      </div>
+      <div
+        id="spButton"
+        data-url="https://open.spotify.com/playlist/37i9dQZF1FwNwuOT3SR1IV?si=6f15cf7390df42aa"
+        data-copy="https://open.spotify.com/playlist/37i9dQZF1FwNwuOT3SR1IV?si=6f15cf7390df42aa"
+        class="link-card cursor-pointer overflow-hidden rounded-2xl group gap-3 relative shadow-lg h-50 flex flex-col p-7 bg-zinc-800"
+      >
+        <div
+          id="snScreen"
+          class="pointer-events-none absolute inset-x-0 -bottom-6 h-0 bg-linear-to-r rounded-t-[50%] group-hover:rounded-lg from-[#1db954] via-[#1ed760] to-[#191414] transition-all duration-700 ease-out group-hover:h-[calc(100%+1.5rem)]"
+        ></div>
+        <div
+          class="items-center absolute flex flex-col gap-2 z-10 left-1/2 -bottom-20 group-hover:bottom-1/2 -translate-x-1/2 translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-700 ease-out"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="size-15 animate-spin [animation-duration:3s] pointer-events-none"
+            viewBox="0 0 1000 1000"
+          >
+            <g class="nc-icon-wrapper" fill="#27272A">
+              <path
+                d="M 519.83691,0.40204111 C 243.89495,-10.566117 11.324418,204.22689 0.40196015,480.16716 -10.56619,756.10802 204.27254,988.63153 480.16822,999.60014 756.10908,1010.5687 988.63259,795.77668 999.6012,519.83586 1010.5241,243.89502 795.72919,11.324491 519.83691,0.40204111 Z M 730.88041,732.84507 c -6.21431,10.96861 -18.32578,16.45433 -30.11722,14.80861 -3.60862,-0.50276 -7.22003,-1.69138 -10.60006,-3.61144 -66.08302,-37.61156 -138.10896,-62.10592 -214.06349,-72.80023 -75.95453,-10.6943 -151.95474,-6.9914 -225.8521,10.96862 -16.0412,3.88289 -32.17353,-5.94289 -36.05783,-21.98292 -3.88458,-16.04005 5.94088,-32.17438 21.98178,-36.05725 81.25624,-19.74291 164.79648,-23.81153 248.24535,-12.06578 83.4488,11.74575 162.60332,38.66301 235.3121,80.02311 14.30574,8.18006 19.3315,26.36867 11.19716,40.71728 z m 65.71733,-131.25183 c -10.19144,18.82864 -33.77153,25.86867 -52.60013,15.67719 -77.32598,-41.81727 -161.04905,-69.28308 -248.84074,-81.6231 -87.79169,-12.3372 -175.80913,-9.00286 -261.68167,9.87144 -4.66144,1.00586 -9.27717,1.18862 -13.75576,0.54862 -15.58404,-2.19449 -28.92866,-13.80003 -32.49324,-30.11722 -4.61572,-20.92864 8.63746,-41.63159 29.56838,-46.24872 94.91885,-20.88578 192.21632,-24.58578 289.19373,-10.96861 96.93171,13.62005 189.47485,43.96586 274.93509,90.21458 18.87437,10.19144 25.86581,33.7258 15.67434,52.60013 z m 72.8488,-147.93189 c -9.59716,18.46292 -29.56866,28.0144 -49.03727,25.27154 -5.2572,-0.73138 -10.42006,-2.37724 -15.40292,-4.93431 -90.02883,-46.84303 -187.00627,-77.78311 -288.23229,-91.99744 -101.22603,-14.21148 -203.00348,-11.19431 -302.44749,9.00289 -25.86636,5.25716 -51.04758,-11.46862 -56.30303,-37.29153 -5.25573,-25.86581 11.47089,-51.04588 37.29183,-56.30304 110.13804,-22.34664 222.74407,-25.68265 334.75585,-9.96289 112.01463,15.72291 219.31783,49.9973 319.03813,101.8689 23.39723,12.15431 32.49153,40.99156 20.33719,64.39161 z"
+              ></path>
+            </g>
+          </svg>
+          <p
+            id="snCopied"
+            class="copy-text z-100 transition-opacity duration-300 text-zinc-800 font-black"
+          >
+            My current vibe playlist
+          </p>
+        </div>
+        <div class="gap-3">
+          <article
+            class="relative z-10 transition-all duration-300 group-hover:opacity-0 group-hover:-translate-y-3 group-hover:scale-75 text-zinc-100"
+          >
+            <h2
+              class="text-6xl self-start font-bold bg-linear-to-r from-[#1db954] via-[#1ed760] to-[#191414] bg-clip-text text-transparent leading-none pb-2"
+            >
+              Spotify
+            </h2>
+            <p class="ml-1">My current vibe playlist</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+      document.querySelectorAll(".link-card").forEach((card) => {
+        const url = card.dataset.url;
+        const copyValue = card.dataset.copy;
+        const label = card.querySelector(".copy-text");
+
+        if (url) {
+          card.addEventListener("click", () => {
+            window.open(url, "_blank", "noopener,noreferrer");
+          });
+        }
+        if (label && copyValue) {
+          const originalText = label.textContent.trim();
+
+          label.addEventListener("click", async (event) => {
+            event.stopPropagation();
+            try {
+              await navigator.clipboard.writeText(copyValue);
+              label.textContent = "Copied!";
+            } catch {
+              label.textContent = "Failed to Copy!";
+            }
+            await sleep(3000);
+            label.textContent = originalText;
+          });
+        }
+      });
+    </script>
   </body>
-  <script src="../scripts/menuscript.js"></script>
-  <script src="../scripts/links.js"></script>
 </html>
